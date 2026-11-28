@@ -11,16 +11,35 @@ Entries before extension 1.10.0 / MCP 1.1.0 were reconstructed from the git hist
 - New **Now in class** widget for the Home Screen and Lock Screen: the class you're in, the time left, the room, and what's next.
 - To Do: dropbox work has a small check beside Submit to mark it turned in, for classes that have a dropbox but take the work on paper. (Android has had it since 0.5.)
 
+- Grades: an item that doesn't count reads "May not count" (Dewey's guess) or "Not counted" in place of its % and effect. Press and hold a graded row to say "Counts in my grade" or "Doesn't count".
+- To Do: work with no due date shows up from the class's gradebook while it's still owed, at the end of the list.
+
+## 2026-11-28 — Extension 1.15.0
+
+Tag: `ext-v1.15.0`
+
 ### Extension
-- Grades: what-if is a mode now, like the iPhone app. Press **What-if** on the course row and every row gets a score box; a bar at the bottom of the window shows your real grade → the what-if one, with Reset and Show real (which keeps what you typed). The hover-only "edit", "drop", "what if" and "+ plan" links are gone.
-- Grades: pick a **Goal** per class (A down to C-), like the iPhone app. The graph's cutoff line, "above / below", "holds down to" and "need X for" all follow it. It was always the A line before.
-- Grades: scores that are new or changed since you last looked get a **New** pill, and the all-classes page shows "N new" beside each class until you open it.
-- The toolbar button shows a count of new grades. Dewey checks your gradebooks every 30 minutes while Chrome is open and you're signed in to Schoology (never during a quiz).
-- Grades (all classes page): **Hide** takes a class off the page; bring it back from "Hidden" at the bottom.
-- To Do on Home: work more than 60 days overdue is tucked behind "N older", so it no longer fills a class's five rows and pushes this week's work out of sight.
-- Fix: the course grade matches Schoology's when a teacher set some items to count for nothing. Schoology doesn't mark those rows, so Dewey checks each category against the percent Schoology shows for it and leaves out the items that don't fit (marked "not counted"). The iPhone and Android apps get the same fix through the shared engine.
-- Done, Studied, Turn in and Remove work without neo-plan. With no token saved they're kept in this browser, one copy per Schoology account, so the daily Schoology sign-out doesn't lose them and another student on the same Chrome sees only their own. With a token, neo-plan holds them as before, and connecting moves the marks made in this browser onto the board (where neo-plan hasn't got a mark of its own).
-- Fix: visiting one of Schoology's own sites (like developers.schoology.com) no longer makes sync, the Claude add-on and the toolbar button use that site instead of your school's.
+- **Search** every class's Materials from one box at the top of the To Do sidebar. It answers on the first keystroke from a copy Dewey reads ahead and refreshes every 30 minutes; a line under the box fills while it reads. On a class page that class comes first, with the others behind one row.
+- **Archive shelf**: one book per class, taller with more items, the last-archived date on its spine. Click a spine to archive that class from any page.
+- Grades: each class gets a card above its table with the grade, its letter, "N above [Goal]", Reset and Graph. It stays in view while that class scrolls by.
+- Grades: click any score (or a "—") and type to try a what-if score; the card, categories and impact follow as you type. Enter keeps it, Esc puts it back, Leave out sits beside the box.
+- Grades: pick a **Goal** per class (A down to C-); the graph's cutoff line, "above / below" and "need X for" follow it.
+- Grades: new or changed scores get a **New** pill, the all-classes page shows "N new" per class, and the toolbar button shows a count. Dewey checks every 30 minutes while you're signed in (never during a quiz).
+- Grades: the course grade matches Schoology's when a teacher set some items to count for nothing. Dewey marks those "not counted" or "may not count"; click the mark to say an item counts, or a row's impact to say it doesn't. Your choice is saved per class.
+- To Do sidebar: "3 days late" instead of "3 d overdue", work ticked Done but not handed in stays red, each class carries a LATE or DUE TODAY stamp, and the due line counts down the last 12 hours.
+- Assignment page: one status card at the top of the right column with the due stamp, status, time left, Done and Turn in, the grade with an in-place what-if, and the type. Links in instructions are visible; attachment names no longer run together.
+- To Do on Home: work more than 60 days overdue is tucked behind "N older".
+- Done, Studied, Turn in and Remove work without neo-plan, kept in this browser per Schoology account. Connecting neo-plan moves them onto the board.
+- Fix: visiting one of Schoology's own sites (like developers.schoology.com) no longer makes Dewey use that site instead of your school's.
+
+## 2026-11-28 — Android 0.7
+
+Tag: `android-v0.7` (beta, sideloaded APK)
+
+### Android
+- Grades: an item that doesn't count reads "May not count" (Dewey's guess) or "Not counted" in place of its % and effect, with no score box in What-if. Press and hold a graded row to say "Counts in my grade" or "Doesn't count"; it's saved per class.
+- Grades: a category whose scores don't add up exactly shows ≈ before its %.
+- Grades match Schoology more often: the shared engine now spots scores a teacher typed straight into the gradebook.
 
 ## 2026-11-28 — MCP 1.2.0
 

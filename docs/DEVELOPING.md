@@ -195,9 +195,9 @@ Each part of Dewey has its own [semantic version](https://semver.org):
 
 | Component | Version lives in | Tag |
 |---|---|---|
-| Extension | `extension/manifest.json` | `ext-v1.14.0` |
-| MCP server | `mcp/package.json` | `mcp-v1.1.1` |
-| Android app | `versionName` in `android/app/build.gradle.kts` | `android-v0.6` |
+| Extension | `extension/manifest.json` | `ext-v1.15.0` |
+| MCP server | `mcp/package.json` | `mcp-v1.2.0` |
+| Android app | `versionName` in `android/app/build.gradle.kts` | `android-v0.7` |
 | Website | `site/package.json` (shown in every page's footer) | `site-v1.0.0` |
 
 For the website, **major** is a redesign, **minor** a new page or section, **patch** copy and fixes. Pushing site changes to main deploys them whatever the version, so bump it and tag when a set of site changes is done.
@@ -207,7 +207,7 @@ If a change touches the bridge contract ([`docs/mcp/MCP-BRIDGE.md`](mcp/MCP-BRID
 **To release:** bump the version, add a [`CHANGELOG.md`](../CHANGELOG.md) entry headed `## <date> — <Component> <version>` (its body becomes the release notes), run both test suites, commit, then tag and push:
 
 ```bash
-git tag -a ext-v1.14.0 -m "Extension 1.14.0"
+git tag -a ext-v1.15.0 -m "Extension 1.15.0"
 ```
 
 ```bash

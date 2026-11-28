@@ -220,7 +220,7 @@ Each tag runs its own workflow, which builds the download, attaches it to a GitH
 |---|---|---|---|
 | `ext-v*` | [`release-extension.yml`](../.github/workflows/release-extension.yml) | `dewey-extension.zip` (`extension/` minus `test/`) | Chrome tab |
 | `android-v*` | [`release-android.yml`](../.github/workflows/release-android.yml) | `dewey-android-<version>.apk` (pre-release); runs the unit tests first | Android tab |
-| `mcp-v*` | [`release-mcp.yml`](../.github/workflows/release-mcp.yml) | `dewey-claude.mcpb`, a one-click Claude Desktop extension ([`mcp/scripts/pack.sh`](../mcp/scripts/pack.sh)); runs the MCP tests first | Claude tab |
+| `mcp-v*` | [`release-mcp.yml`](../.github/workflows/release-mcp.yml) | `dewey-claude.mcpb`, a one-click Claude Desktop extension ([`mcp/scripts/pack.sh`](../mcp/scripts/pack.sh)); runs the MCP tests first | not offered yet (GitHub release only) |
 | `site-v*` | none: pushing site changes to main deploys them | | |
 
 Only extension releases are marked **Latest**: the README's Download button is `releases/latest/download/dewey-extension.zip`. The workflow checks the tag matches the version in the file, so a tag on an unbumped version fails. To rebuild the current version's download without a new tag, run the workflow by hand from the **Actions** tab.

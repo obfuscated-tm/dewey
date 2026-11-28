@@ -306,7 +306,7 @@ Connect Dewey to [Claude Desktop](https://claude.ai/download) and just ask:
 <summary><b>Set it up (about 5 minutes)</b></summary>
 <br>
 
-**Easiest:** with the extension in Chrome, download [**dewey-claude.mcpb**](https://github.com/obfuscated-tm/dewey/releases?q=mcp-v) (or from the Claude tab on [dewey.owen64.me](https://dewey.owen64.me/#install)) and double-click it. Claude Desktop opens it; click **Install**. Then skip to step 5.
+**Easiest:** with the extension in Chrome, download [**dewey-claude.mcpb**](https://github.com/obfuscated-tm/dewey/releases?q=mcp-v) and double-click it. Claude Desktop opens it; click **Install**. Then skip to step 5.
 
 The manual way needs the source download (see **Install from source** under [Install](#-install-the-extension-2-minutes)) (the ZIP only has the extension).
 

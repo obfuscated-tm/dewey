@@ -6,9 +6,6 @@ Entries before extension 1.10.0 / MCP 1.1.0 were reconstructed from the git hist
 
 ## Unreleased
 
-### Website
-- New **Claude** tab under Get Dewey, with the add-on's download once an MCP release has one.
-
 ### iPhone
 - **Schedule** in Settings: type your bell schedule once as day types you name (Block A, Rally…), pick which one each weekday uses (or start from your school's: the five Fremont Union high schools), and set the class, room and teacher of each period. A new day type can start from your Schoology classes or as a copy of another. A **Today** switch covers rally and minimum days.
 - New **Now in class** widget for the Home Screen and Lock Screen: the class you're in, the time left, the room, and what's next.

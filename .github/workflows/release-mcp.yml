@@ -1,6 +1,6 @@
 # Packs the Claude add-on (mcp/) into dewey-claude.mcpb, a one-click Claude
-# Desktop extension, attaches it to a GitHub release, then redeploys the site
-# so its Claude button offers the new version.
+# Desktop extension, and attaches it to a GitHub release. The website doesn't
+# offer it yet; the README links to the releases.
 #
 # Runs when an mcp-v* tag is pushed, or by hand from the Actions tab
 # (it then releases whatever version mcp/package.json says).
@@ -64,9 +64,3 @@ jobs:
             --target "$GITHUB_SHA" --latest=false \
             --title "Dewey for Claude $VERSION" --notes-file notes.md
 
-  # A release made with the Actions token doesn't fire deploy-site.yml's
-  # `release` trigger, so call it directly.
-  deploy-site:
-    needs: release
-    uses: ./.github/workflows/deploy-site.yml
-    secrets: inherit

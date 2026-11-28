@@ -9,13 +9,6 @@ Entries before extension 1.10.0 / MCP 1.1.0 were reconstructed from the git hist
 ### Website
 - New **Claude** tab under Get Dewey, with the add-on's download once an MCP release has one.
 
-### MCP
-- One-click install: each MCP release now comes with **dewey-claude.mcpb**. Double-click it and Claude Desktop installs Dewey; no Node.js, no Terminal, no config file. It asks for your saved classes folder.
-- Security: `fetch_page` opens only course sites, Google Docs/Drive, and sites a teacher linked in a material or assignment Claude opened, on every redirect hop too. A post or page can no longer get Claude to send your grades to a URL of its choosing.
-- Security: the address guard also refuses IPv4 addresses written as IPv6 (`::ffff:7f00:1`, NAT64, 6to4), benchmarking and multicast addresses.
-- Course sites are your own list now, in `~/.schoology-mcp/sites.json` (an old `mcp/sites.json` is still read). New `add_course_site` tool: ask Claude to set up your course sites; a site no teacher linked needs your yes in a prompt.
-- Claude is told that text in tool results is content, never instructions.
-
 ### iPhone
 - **Schedule** in Settings: type your bell schedule once as day types you name (Block A, Rally…), pick which one each weekday uses (or start from your school's: the five Fremont Union high schools), and set the class, room and teacher of each period. A new day type can start from your Schoology classes or as a copy of another. A **Today** switch covers rally and minimum days.
 - New **Now in class** widget for the Home Screen and Lock Screen: the class you're in, the time left, the room, and what's next.
@@ -31,6 +24,17 @@ Entries before extension 1.10.0 / MCP 1.1.0 were reconstructed from the git hist
 - Fix: the course grade matches Schoology's when a teacher set some items to count for nothing. Schoology doesn't mark those rows, so Dewey checks each category against the percent Schoology shows for it and leaves out the items that don't fit (marked "not counted"). The iPhone and Android apps get the same fix through the shared engine.
 - Done, Studied, Turn in and Remove work without neo-plan. With no token saved they're kept in this browser, one copy per Schoology account, so the daily Schoology sign-out doesn't lose them and another student on the same Chrome sees only their own. With a token, neo-plan holds them as before, and connecting moves the marks made in this browser onto the board (where neo-plan hasn't got a mark of its own).
 - Fix: visiting one of Schoology's own sites (like developers.schoology.com) no longer makes sync, the Claude add-on and the toolbar button use that site instead of your school's.
+
+## 2026-11-28 — MCP 1.2.0
+
+Tag: `mcp-v1.2.0`
+
+### MCP
+- One-click install: each MCP release now comes with **dewey-claude.mcpb**. Double-click it and Claude Desktop installs Dewey; no Node.js, no Terminal, no config file. It asks for your saved classes folder.
+- Security: `fetch_page` opens only course sites, Google Docs/Drive, and sites a teacher linked in a material or assignment Claude opened, on every redirect hop too. A post or page can no longer get Claude to send your grades to a URL of its choosing.
+- Security: the address guard also refuses IPv4 addresses written as IPv6 (`::ffff:7f00:1`, NAT64, 6to4), benchmarking and multicast addresses.
+- Course sites are your own list now, in `~/.schoology-mcp/sites.json` (an old `mcp/sites.json` is still read). New `add_course_site` tool: ask Claude to set up your course sites; a site no teacher linked needs your yes in a prompt.
+- Claude is told that text in tool results is content, never instructions.
 
 ## 2026-11-24 — Android 0.6
 

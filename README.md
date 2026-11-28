@@ -18,7 +18,7 @@ A free Chrome extension for students on any school's Schoology, plus iPhone and 
 
 <br>
 
-[![Latest extension](https://img.shields.io/github/v/release/obfuscated-tm/dewey?filter=ext-v*&label=extension&color=1D9E75)](https://github.com/obfuscated-tm/dewey/releases/latest) ![iOS app: beta](https://img.shields.io/badge/iOS%20app-beta-0F6E56?logo=apple) ![Android app: beta](https://img.shields.io/badge/Android%20app-beta-0F6E56?logo=android) ![Claude add-on 1.1.0](https://img.shields.io/badge/Claude%20add--on-1.1.0-d97706) [![All rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-555555)](LICENSE)
+[![Latest extension](https://img.shields.io/github/v/release/obfuscated-tm/dewey?filter=ext-v*&label=extension&color=1D9E75)](https://github.com/obfuscated-tm/dewey/releases/latest) ![iOS app: beta](https://img.shields.io/badge/iOS%20app-beta-0F6E56?logo=apple) ![Android app: beta](https://img.shields.io/badge/Android%20app-beta-0F6E56?logo=android) ![Claude add-on 1.2.0](https://img.shields.io/badge/Claude%20add--on-1.2.0-d97706) [![All rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-555555)](LICENSE)
 
 [**Install**](#-install-the-extension-2-minutes) · [**Features**](#-what-you-get) · [**Phone apps**](#-dewey-for-iphone-and-android-beta) · [**Claude**](#-study-with-claude-optional) · [**Safety**](#%EF%B8%8F-is-it-safe) · [**Help**](#-troubleshooting)
 
@@ -306,7 +306,9 @@ Connect Dewey to [Claude Desktop](https://claude.ai/download) and just ask:
 <summary><b>Set it up (about 5 minutes)</b></summary>
 <br>
 
-This needs the source download (see **Install from source** under [Install](#-install-the-extension-2-minutes)) (the ZIP only has the extension).
+**Easiest:** with the extension in Chrome, download [**dewey-claude.mcpb**](https://github.com/obfuscated-tm/dewey/releases?q=mcp-v) (or from the Claude tab on [dewey.owen64.me](https://dewey.owen64.me/#install)) and double-click it. Claude Desktop opens it; click **Install**. Then skip to step 5.
+
+The manual way needs the source download (see **Install from source** under [Install](#-install-the-extension-2-minutes)) (the ZIP only has the extension).
 
 1. **Install Node.js** from [nodejs.org](https://nodejs.org) (pick LTS).
 2. **Open Terminal** (Mac) or **Command Prompt** (Windows), go into the `dewey` folder, and run:
